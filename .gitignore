@@ -1,0 +1,14 @@
+# Node
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Angular
+week9-client/node_modules/
+week9-client/dist/
+week9-client/.angular/
+
+# Mac / Logs
+.DS_Store
+*.log
+logs/
