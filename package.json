@@ -1,0 +1,24 @@
+{
+  "name": "week9software",
+  "version": "1.0.0",
+  "description": "This repo contains: - **App/** → MongoDB seed scripts (add, read, update, remove) - **server/** → Express API (CRUD routes) - **week9-client/** → Angular frontend (products, add, update)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/H3Tp/week9software.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/H3Tp/week9software/issues"
+  },
+  "homepage": "https://github.com/H3Tp/week9software#readme",
+  "dependencies": {
+    "mongodb": "^6.19.0"
+  }
+}
